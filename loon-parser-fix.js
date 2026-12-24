@@ -1,6 +1,6 @@
 // Wrapper around Sub-Store Loon parser: after conversion, patch trojan+ws
 // nodes missing ws Host / ALPN (host=<sni>, alpn=http/1.1).
-const PARSER_URL = "https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-parser.loon.min.js";
+const PARSER_URL = "https://raw.githubusercontent.com/sub-store-org/Sub-Store/release/sub-store-parser.loon.min.js";
 const realDone = $done;
 let finished = false;
 function patch(content) {
